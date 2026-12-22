@@ -65,7 +65,7 @@ public class EstructurasdeDatos : MonoBehaviour
             Debug.Log(nombre);
         }
     }
-    void DemoHasgset()
+    void DemoHashset()
     {
         for (int i = 0; 0 < 20; i++)
         {
